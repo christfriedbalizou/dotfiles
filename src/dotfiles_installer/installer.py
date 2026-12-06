@@ -132,8 +132,8 @@ VIM_PLUGINS = (
     # renovate: datasource=github-tags depName=psf/black versioning=semver-coerced  # noqa: E501
     GitSource(
         "https://github.com/psf/black.git",
-        "26.10.1",
-        "258e7dbf348bc23cb70b8cdf693481c04634ebcc",
+        "26.12.0",
+        "d90b523343f036139c25bec90a5f3cc13945b33f",
     ),
     # renovate: datasource=github-tags depName=vim-syntastic/syntastic versioning=semver-coerced  # noqa: E501
     GitSource(
