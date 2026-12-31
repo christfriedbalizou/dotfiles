@@ -91,7 +91,7 @@ VIM_PLUGINS = (
     GitSource(
         "https://github.com/mattn/emmet-vim.git",
         "master",
-        "105d9e6040e67d5d55f8d7b23a157a0bbec2efa1",
+        "6eff06576416017a4156f77685b12ef9eb1894b3",
     ),
     # renovate: datasource=github-tags depName=preservim/tagbar versioning=semver-coerced  # noqa: E501
     GitSource(
